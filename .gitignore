@@ -1,7 +1,32 @@
-.anchor
+# Dependencies
+node_modules/
+target/
+**/node_modules/
+
+# Build artifacts
+dist/
+build/
+*.so
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
-target
-**/*.rs.bk
-node_modules
-test-ledger
-.yarn
+Thumbs.db
+
+# Logs
+*.log
+test-ledger/
+
+# Anchor
+.anchor/
+test-ledger/
