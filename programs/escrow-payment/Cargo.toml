@@ -1,0 +1,20 @@
+[package]
+name = "escrow-payment"
+version = "0.1.0"
+description = "Solana Pay Escrow with dispute resolution"
+edition = "2021"
+
+[dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "solana_pay_escrow"
+
+[features]
+no-entrypoint = []
+no-idl = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+default = []
